@@ -76,7 +76,7 @@ function structuredDataTags(route) {
 }
 
 function buildPage(route, appHtml) {
-  const canonical = `${SITE_ORIGIN}${route.path === '/' ? '/' : route.path}`
+  const canonical = `${SITE_ORIGIN}${route.path === '/' ? '/' : `${route.path}/`}`
 
   let html = template
     .replace(/<title>[^<]*<\/title>/i, `<title>${attr(route.title)}</title>`)
@@ -173,7 +173,7 @@ const sitemap = [
     const lastmod = lastModified(r.sources)
     return [
       '  <url>',
-      `    <loc>${SITE_ORIGIN}${r.path === '/' ? '/' : r.path}</loc>`,
+      `    <loc>${SITE_ORIGIN}${r.path === '/' ? '/' : `${r.path}/`}</loc>`,
       ...(lastmod ? [`    <lastmod>${lastmod}</lastmod>`] : []),
       `    <priority>${r.priority}</priority>`,
       '  </url>'
@@ -220,7 +220,7 @@ const llms = [
   '',
   ...indexable.map(
     (r) =>
-      `- [${r.title}](${SITE_ORIGIN}${r.path === '/' ? '/' : r.path}): ${r.summary}`
+      `- [${r.title}](${SITE_ORIGIN}${r.path === '/' ? '/' : `${r.path}/`}): ${r.summary}`
   ),
   '',
   '## Source',

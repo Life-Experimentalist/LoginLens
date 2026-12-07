@@ -67,7 +67,13 @@ export const ROUTES: RouteMeta[] = [
             '@type': 'Organization',
             '@id': PUBLISHER_ID,
             name: 'Life Experimentalist',
-            url: 'https://github.com/Life-Experimentalist'
+            url: 'https://github.com/Life-Experimentalist',
+            founder: {
+              '@type': 'Person',
+              '@id': 'https://vkrishna04.me/#person',
+              name: 'Krishna GSVV',
+              url: 'https://vkrishna04.me'
+            }
           },
           {
             '@type': 'WebSite',
@@ -122,11 +128,11 @@ export const ROUTES: RouteMeta[] = [
       {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
-        '@id': `${SITE_ORIGIN}/docs#article`,
+        '@id': `${SITE_ORIGIN}/docs/#article`,
         headline: 'LoginLens Documentation',
         description:
           'How LoginLens works: what it stores and where, the permissions it asks for and why, OAuth recording, CSV import, encrypted backups, and cross-browser installation.',
-        url: `${SITE_ORIGIN}/docs`,
+        url: `${SITE_ORIGIN}/docs/`,
         inLanguage: 'en',
         isPartOf: { '@id': WEBSITE_ID },
         about: { '@id': APP_ID },
@@ -163,9 +169,9 @@ export const ROUTES: RouteMeta[] = [
       {
         '@context': 'https://schema.org',
         '@type': 'WebApplication',
-        '@id': `${SITE_ORIGIN}/decrypt#tool`,
+        '@id': `${SITE_ORIGIN}/decrypt/#tool`,
         name: 'LoginLens Backup Decryptor',
-        url: `${SITE_ORIGIN}/decrypt`,
+        url: `${SITE_ORIGIN}/decrypt/`,
         applicationCategory: 'SecurityApplication',
         browserRequirements:
           'Requires a browser with JavaScript and the Web Crypto API',
