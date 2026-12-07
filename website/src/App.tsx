@@ -223,7 +223,7 @@ export const AppShell: React.FC = () => {
           </div>
 
           <div className="max-w-7xl mx-auto px-6 pt-8 border-t border-zinc-800/50 flex flex-col md:flex-row items-center justify-between gap-4 text-zinc-500 text-xs">
-            <p>© {new Date().getFullYear()} LoginLens. Built for privacy.</p>
+            <p>© {new Date().getFullYear()} LoginLens. Built for privacy by <a href="https://vkrishna04.me" className="underline hover:text-zinc-300">Krishna GSVV</a>. <a href="https://vkrishna04.me/projects/loginlens" className="underline hover:text-zinc-300">About this project</a></p>
             <div className="flex gap-4">
               <a href={REPO_URL} {...EXTERNAL_LINK_PROPS} aria-label="LoginLens on GitHub" className="hover:text-zinc-300 transition-colors">
                 <Github className="w-4 h-4" />

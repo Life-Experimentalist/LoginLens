@@ -162,3 +162,7 @@ what a change needs before it can land. Security issues go to
 ## License
 
 Apache-2.0. See [LICENSE](./LICENSE).
+
+---
+
+Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/loginlens](https://vkrishna04.me/projects/loginlens).
