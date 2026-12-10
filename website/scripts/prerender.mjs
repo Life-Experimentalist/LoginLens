@@ -190,6 +190,7 @@ const robots = [
   // Only meaningful as the page the browser opens at the moment of an
   // uninstall; arriving here from a search result would be confusing.
   'Disallow: /uninstall',
+  'Content-Signal: search=yes, ai-input=yes, ai-train=yes',
   '',
   '# Answer engines and LLM indexers are explicitly welcome.',
   ...['GPTBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-Web', 'PerplexityBot', 'Google-Extended'].flatMap(
