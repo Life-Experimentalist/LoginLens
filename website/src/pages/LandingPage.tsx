@@ -197,7 +197,7 @@ export const LandingPage: React.FC = () => {
                 Install Extension
               </a>
               <Link
-                to="/decrypt"
+                to="/decrypt/"
                 className="w-full sm:w-auto px-8 py-4 bg-zinc-900 hover:bg-zinc-800 text-zinc-100 border border-zinc-800 rounded-2xl font-bold text-base flex items-center justify-center gap-2 transition-all hover:scale-[1.02]"
               >
                 <ShieldCheck className="w-5 h-5 text-indigo-400" />
@@ -575,7 +575,7 @@ export const LandingPage: React.FC = () => {
             </p>
           </div>
           <Link
-            to="/docs"
+            to="/docs/"
             className="shrink-0 px-5 py-2.5 rounded-xl border border-zinc-800 bg-zinc-900 text-zinc-300 hover:text-zinc-100 hover:bg-zinc-800 font-bold text-xs transition-colors text-center"
           >
             Read the full privacy breakdown
@@ -645,7 +645,7 @@ export const LandingPage: React.FC = () => {
               Get LoginLens Now
             </a>
             <Link
-              to="/docs"
+              to="/docs/"
               className="px-8 py-4 bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-zinc-700 font-bold rounded-2xl text-base transition-all"
             >
               Read Documentation

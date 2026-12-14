@@ -55,17 +55,17 @@ const Navbar: React.FC = () => {
             Home
           </Link>
           <Link
-            to="/decrypt"
+            to="/decrypt/"
             className={`flex items-center gap-1.5 transition-colors hover:text-zinc-100 ${
-              location.pathname === '/decrypt' ? 'text-indigo-400 font-bold' : ''
+              location.pathname.startsWith('/decrypt') ? 'text-indigo-400 font-bold' : ''
             }`}
           >
             <ShieldCheck size={16} className="text-indigo-400" />
             In-Browser Decryptor
           </Link>
           <Link
-            to="/docs"
-            className={`transition-colors hover:text-zinc-100 ${location.pathname === '/docs' ? 'text-indigo-400 font-bold' : ''}`}
+            to="/docs/"
+            className={`transition-colors hover:text-zinc-100 ${location.pathname.startsWith('/docs') ? 'text-indigo-400 font-bold' : ''}`}
           >
             Documentation
           </Link>
@@ -131,14 +131,14 @@ const Navbar: React.FC = () => {
             Home
           </Link>
           <Link
-            to="/decrypt"
+            to="/decrypt/"
             onClick={() => setMobileMenuOpen(false)}
             className="block font-bold text-sm text-indigo-400 flex items-center gap-2"
           >
             <ShieldCheck size={16} /> In-Browser Decryptor
           </Link>
           <Link
-            to="/docs"
+            to="/docs/"
             onClick={() => setMobileMenuOpen(false)}
             className="block font-bold text-sm text-zinc-200"
           >
@@ -205,8 +205,8 @@ export const AppShell: React.FC = () => {
             <div>
               <h4 className="font-semibold text-zinc-100 mb-4 text-xs uppercase tracking-wider">Product & Tools</h4>
               <ul className="space-y-2 text-xs text-zinc-400 font-medium">
-                <li><Link to="/decrypt" className="hover:text-indigo-400 transition-colors">In-Browser Decryptor</Link></li>
-                <li><Link to="/docs" className="hover:text-indigo-400 transition-colors">Documentation</Link></li>
+                <li><Link to="/decrypt/" className="hover:text-indigo-400 transition-colors">In-Browser Decryptor</Link></li>
+                <li><Link to="/docs/" className="hover:text-indigo-400 transition-colors">Documentation</Link></li>
                 <li><a href={RELEASES_URL} {...EXTERNAL_LINK_PROPS} className="hover:text-indigo-400 transition-colors">Releases</a></li>
               </ul>
             </div>

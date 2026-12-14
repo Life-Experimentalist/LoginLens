@@ -28,13 +28,13 @@ export const NotFoundPage: React.FC = () => (
         Home
       </Link>
       <Link
-        to="/docs"
+        to="/docs/"
         className="px-5 py-2.5 rounded-xl border border-zinc-800 bg-zinc-900 text-zinc-300 hover:text-zinc-100 font-bold text-xs transition-colors"
       >
         Documentation
       </Link>
       <Link
-        to="/decrypt"
+        to="/decrypt/"
         className="px-5 py-2.5 rounded-xl border border-zinc-800 bg-zinc-900 text-zinc-300 hover:text-zinc-100 font-bold text-xs transition-colors"
       >
         In-Browser Decryptor
