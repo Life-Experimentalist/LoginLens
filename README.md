@@ -165,4 +165,6 @@ Apache-2.0. See [LICENSE](./LICENSE).
 
 ---
 
+More projects: https://vkrishna04.me/projects
+
 Built by [Krishna GSVV](https://vkrishna04.me). Project page: [vkrishna04.me/projects/loginlens](https://vkrishna04.me/projects/loginlens).
