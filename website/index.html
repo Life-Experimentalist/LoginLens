@@ -62,7 +62,10 @@
          ships, and scripts/assert-build.sh checks them. -->
   </head>
   <body class="bg-zinc-950 text-zinc-50 antialiased selection:bg-indigo-500/30 overflow-x-hidden min-h-screen">
+    <!-- the demo addresses on the landing page are not contact details; keep Cloudflare from rewriting them -->
+    <!--email_off-->
     <div id="root"></div>
+    <!--/email_off-->
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

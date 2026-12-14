@@ -72,7 +72,7 @@ export const ROUTES: RouteMeta[] = [
               '@type': 'Person',
               '@id': 'https://vkrishna04.me/#person',
               name: 'Krishna GSVV',
-              url: 'https://vkrishna04.me'
+              url: 'https://vkrishna04.me/'
             }
           },
           {
@@ -81,6 +81,12 @@ export const ROUTES: RouteMeta[] = [
             name: 'LoginLens',
             url: `${SITE_ORIGIN}/`,
             inLanguage: 'en',
+            author: {
+              '@type': 'Person',
+              '@id': 'https://vkrishna04.me/#person',
+              name: 'Krishna GSVV',
+              url: 'https://vkrishna04.me/'
+            },
             publisher: { '@id': PUBLISHER_ID }
           },
           {
